@@ -37,7 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'game',
+    'game', # mendaftarkan app game (permainan Gunting Batu Kertas) ke project
 ]
 
 MIDDLEWARE = [

@@ -5,12 +5,12 @@ Permainan Gunting Batu Kertas berbasis web menggunakan Python Django.
 ## Pembagian Tugas
 
 ### 1. Nabila Safitri
-* **File:** `base.html`, `ronde.html`
-* **Tugas:** membuat kerangka halaman dan halaman ronde (tombol pilihan, hasil ronde, dan skor sementara)
+* **File:** `views.py`, `ronde.html`
+* **Tugas:** mengatur tampilan dan halaman ronde (tombol pilihan, hasil ronde, dan skor sementara)
 
 ### 2. Cindi Meiska Sahara
-* **File:** `logika.py`, `views.py`
-* **Tugas:** membuat logika permainan (pilihan komputer, penentuan pemenang, dan juara) serta mengatur alur ronde di views
+* **File:** `logika.py`, `base.html`
+* **Tugas:** membuat logika permainan (pilihan komputer, penentuan pemenang, dan juara) membuat kerangka halaman 
 
 ### 3. Siti Hanifah Mayangsari
 * **File:** `hasil.html`, `urls.py`
