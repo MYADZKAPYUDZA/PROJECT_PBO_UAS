@@ -1,0 +1,18 @@
+{% extends 'game/base.html' %}
+
+{% block content %}
+    {% if terakhir %}
+    <div class="card mb-3">
+        <div class="card-body">
+           <p class="mb-1">Anda: <b>{{ terakhir.pemain }}</b></p>
+           <p class="mb-1">Komputer: <b>{{ terakhir.komputer }}</b></p>
+           <p class="mb-0">Hasil: <b>{{ terakhir.hasil }}</b></p>  
+        </div>
+    </div>
+    {% endif %}
+
+    <p class="text-center">
+        skor: Anda {{ skor.pemain }} - {{ skor.komputer }} Komputer (seri {{ seri }})
+    </p>
+
+    <h4 class="text-center mb-3">RONDE {{ ronde_ke }} / {{ total_ronde }}</h4>
