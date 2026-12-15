@@ -16,3 +16,14 @@
     </p>
 
     <h4 class="text-center mb-3">RONDE {{ ronde_ke }} / {{ total_ronde }}</h4>
+
+    <form method="post" class="d-flex justify-content-center gap-2">
+        {% csrf_token %}
+        <button class="btn btn-primary" name="pilihan"
+value="1">Gunting</button>
+        <button class="btn btn-primary" name="pilihan"
+value="2">Batu</button>
+        <button class="btn btn-primary" name="pilihan"
+value="3">Kertas</button>
+    </form>
+{% endblock %}
