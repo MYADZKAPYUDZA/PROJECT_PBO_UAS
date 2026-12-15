@@ -10,11 +10,3 @@ def tentukan_pemenang(pemain, komputer):
         return "pemain"
     else:
         return "komputer" 
-
-def tentukan_juara(skor):
-    if skor["pemain"] > skor["komputer"]:
-        return "Selamat, Anda Juara!"
-    elif skor["komputer"] > skor["pemain"]:
-        return "Komputer Juara, coba lagi!"
-    else:
-        return "Permainan berakhir seri."
