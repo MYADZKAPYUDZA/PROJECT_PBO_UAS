@@ -29,3 +29,10 @@ def main(request):
             request.session['terakhir'] = {'pemain' : nama_pilihan[pemain], 'komputer' : nama_pilihan[komputer], 'hasil' : pesan_hasil[hasil]}
         return redirect('main')
     
+    konteks = {
+        'skor': skor,
+        'putaran': putaran,
+        'ronde_ke': putaran + 1,
+        'total_ronde': total_ronde,
+        'terakhir': request.session.get('terakhir'),
+    }    
