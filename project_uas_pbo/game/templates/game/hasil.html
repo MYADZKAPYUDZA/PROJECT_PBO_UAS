@@ -4,7 +4,21 @@
 <div class="card">
   <div class="card-body text-center">
     <h2 class="mb-3">HASIL PERMAINAN</h2>
- </div>
+
+    {# Rekap skor, nilainya dikirim dari views.py #}
+    <p class="mb-1">Jumlah ronde: {{ putaran }}</p>
+    <p class="mb-1">Anda menang: {{ skor.pemain }}</p>
+    <p class="mb-1">Komputer menang: {{ skor.komputer }}</p>
+    <p class="mb-3">Seri: {{ skor.seri }}</p>
+
+    {# Teks juara dari tentukan_juara() di logika.py #}
+    <h3 class="mb-3">{{ juara }}</h3>
+
+    {# Nama perangkat dari platform.node() #}
+    <p class="text-muted">Nama komputer: {{ nama_komputer }}</p>
+
+    {# Tombol main lagi: skor di-reset lewat alamat 'mulai' di urls.py #}
+    <a href="{% url 'mulai' %}" class="btn btn-success">Main lagi</a>
+  </div>
 </div>
 {% endblock %}
-   
