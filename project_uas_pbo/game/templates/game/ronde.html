@@ -12,10 +12,10 @@
     {% endif %}
 
     <p class="text-center">
-        skor: Anda {{ skor.pemain }} - {{ skor.komputer }} Komputer (seri {{ seri }})
+        Skor: Anda {{ skor.pemain }} - {{ skor.komputer }} Komputer (seri {{ skor.seri }})
     </p>
 
-    <h4 class="text-center mb-3">RONDE {{ ronde_ke }} / {{ total_ronde }}</h4>
+    <h4 class="text-center mb-3">[ RONDE {{ ronde_ke }} / {{ total_ronde }} ]</h4>
 
     <form method="post" class="d-flex justify-content-center gap-2">
         {% csrf_token %}

@@ -11,16 +11,16 @@ def mulai (request):
 
 def main(request):
     if 'skor' not in request.session:
-        return redirect('main')
+        return redirect('mulai')
 
     skor = request.session['skor']
-    putaran = request.session['pilihan']
+    putaran = request.session['putaran']
 
     if request.method == 'POST':
         pilihan = request.POST.get ('pilihan')
         if pilihan in ('1', '2' '3') and putaran < total_ronde:
             pemain = int(pilihan)
-            komputer = pilihan_komputer
+            komputer = pilihan_komputer()
             hasil = tentukan_pemenang(pemain, komputer)
             skor[hasil] +=1
             putaran += 1
