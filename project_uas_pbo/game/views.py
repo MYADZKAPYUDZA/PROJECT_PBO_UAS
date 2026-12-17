@@ -36,3 +36,10 @@ def main(request):
         'total_ronde': total_ronde,
         'terakhir': request.session.get('terakhir'),
     }    
+
+    if putaran >= total_ronde:
+        konteks['juara'] = tentukan_juara(skor)
+        konteks ['nama_komputer'] = platform.node()
+        return render(request, 'game/hasil.html', konteks)
+
+    return render(request, 'game/ronde.html', konteks)
