@@ -18,7 +18,7 @@ def main(request):
 
     if request.method == 'POST':
         pilihan = request.POST.get ('pilihan')
-        if pilihan in ('1', '2' '3') and putaran < total_ronde:
+        if pilihan in ('1', '2', '3') and putaran < total_ronde:
             pemain = int(pilihan)
             komputer = pilihan_komputer()
             hasil = tentukan_pemenang(pemain, komputer)
